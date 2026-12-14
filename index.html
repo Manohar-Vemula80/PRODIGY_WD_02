@@ -37,6 +37,7 @@
 </head>
 
 <body class="index-page">
+  <div id="scroll-progress" aria-hidden="true"></div>
 
   <header id="header" class="header dark-background d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
@@ -63,26 +64,9 @@
       <ul>
         <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
         <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="#skills"><i class="bi bi-lightning-charge navicon"></i> Skills</a></li>
         <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <!-- <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li> -->
-        <!-- <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li>
-        <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-          <ul> -->
-            <!-- <li><a href="#">Dropdown 1</a></li>
-            <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-              <ul>
-                <li><a href="#">Deep Dropdown 1</a></li>
-                <li><a href="#">Deep Dropdown 2</a></li>
-                <li><a href="#">Deep Dropdown 3</a></li>
-                <li><a href="#">Deep Dropdown 4</a></li>
-                <li><a href="#">Deep Dropdown 5</a></li>
-              </ul>
-            </li>
-            <li><a href="#">Dropdown 2</a></li>
-            <li><a href="#">Dropdown 3</a></li>
-            <li><a href="#">Dropdown 4</a></li>
-          </ul> -->
-        </li>
+        <li><a href="#projects"><i class="bi bi-box-seam navicon"></i> Projects</a></li>
         <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
       </ul>
     </nav>
@@ -94,11 +78,17 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/manohar2.photo.jpg" alt="" data-aos="fade-in" class="">
+      <img src="assets/img/manohar2.photo.jpg" alt="Manohar Vemula" data-aos="fade-in" class="hero-bg-img">
+      <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container hero-content-3d" data-aos="fade-up" data-aos-delay="100">
+        <div class="hero-badge"><span class="pulse-dot"></span> Fullstack Developer &amp; B-Tech IT</div>
         <h2>Manohar Vemula</h2>
-        <p>I'm <span class="typed" data-typed-items="Designer, Developer">Designer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p>I'm <span class="typed" data-typed-items="Designer, Developer, Fullstack Engineer, Problem Solver">Designer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-3d-primary"><i class="bi bi-rocket-takeoff"></i> View Projects</a>
+          <a href="#contact" class="btn-3d-ghost"><i class="bi bi-chat-dots"></i> Contact Me</a>
+        </div>
       </div>
 
     </section><!-- /Hero Section -->
@@ -114,9 +104,11 @@
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4 justify-content-center">
+        <div class="row gy-4 justify-content-center align-items-center">
           <div class="col-lg-4">
-            <img src="assets/img/manohar.photo.jpg" class="img-fluid" alt="">
+            <div class="about-img-3d-wrap" data-tilt-3d>
+              <img src="assets/img/manohar.photo.jpg" class="img-fluid about-img-3d" alt="Manohar Vemula">
+            </div>
           </div>
           <div class="col-lg-8 content">
             <h2> Designer &amp; Web Developer.</h2>
@@ -204,14 +196,14 @@
             <div class="progress">
               <span class="skill"><span>DSA</span> <i class="val">70%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div><!-- End Skills Item -->
 
             <div class="progress">
               <span class="skill"><span>Python</span> <i class="val">65%</i></span>
               <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100"></div>
+                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
               </div>
             </div><!-- End Skills Item -->
 
@@ -237,96 +229,127 @@
         <div class="row">
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Sumary</h3>
+            <h3 class="resume-title">Summary</h3>
 
             <div class="resume-item pb-0">
               <h4>Manohar Vemula</h4>
-              <p><em>beginner Fullstack Developer proficient in building scalable web applications, with strong expertise in Data Structures & Algorithms (DSA) using C++. Skilled in Python and Core Java for backend development, and adept at creating seamless frontend experiences using modern frameworks</em></p>
+              <p><em>Fullstack Developer proficient in building scalable web applications, with strong expertise in Data Structures &amp; Algorithms (DSA) using C++. Skilled in Python and Core Java for backend development, and adept at creating seamless frontend experiences using modern frameworks.</em></p>
               <ul>
-                <li>Bhiwandi ,Maharashtra</li>
+                <li>Bhiwandi, Maharashtra</li>
                 <li>8668797704</li>
                 <li>manoharvemula57@gmail.com</li>
               </ul>
-            </div><!-- Edn Resume Item -->
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>B-Tech of Information Technology &amp; web Developer</h4>
-              <h5>2023-pursuing</h5>
-              <p><em>SKN sinhgad Institute of Technology, lonavala</em></p>
-              <p>Eager to apply academic knowledge and hands-on coding experience to real-world projects, while continuously learning and growing as a developer</p>
-
-            </div>
-            <h3 class="resume-title">Projects</h3>
-            <div class="resume-item">
-              <h4>Weather App</h4>
-              <p>A weather app shows real-time weather info like temperature, rain, humidity, and forecasts. It uses your location (via GPS) or lets you search cities. Data is pulled from weather APIs like OpenWeatherMap or WeatherAPI.</p>
-              <button><a href="https://prodigy-wd-05-ruby.vercel.app/" rel="">Application</a></button>
-            </div>
-            <div class="resume-item">
-              <h4>Portfolio</h4>
-              <p>A portfolio—especially in a professional or creative context—is a curated collection of your best work, skills, or accomplishments that showcases what you can do. It's used to demonstrate your experience and talent to potential employers, clients, or collaborators.</p>
-              <button><a href="https://manoharvemula57.github.io/portfolio/" rel="">Application</a></button>
-            </div>
-            <div class="resume-item">
-              <h4>AI Stock Analysis Platform</h4>
-              <p>Developed an AI-powered stock analysis platform that leverages machine learning and financial data to predict stock trends, analyze market sentiment, and provide data-driven investment insights through interactive visualizations and real-time analytics.</p>
-              <button><a href="https://stack-saas.vercel.app/" rel="">Application</a></button>
-            </div>
-            <div class="resume-item">
-              <h4>EngiMentor</h4>
-              <p>Developed EngiMentor, an AI-powered mentoring platform that provides personalized career guidance, skill development roadmaps, project recommendations, and learning resources for engineering students.</p>
-              <button><a href="https://github.com/Manohar-Vemula80/EngiMentor" rel="">Application</a></button>
-            </div>
-            <div class="resume-item">
-              <h4>Currency Exchange App</h4>
-              <p>Developed a real-time Currency Exchange App that integrates live exchange rate APIs to provide accurate multi-currency conversions through a responsive and user-friendly interface.</p>
-              <button><a href="https://github.com/Manohar-Vemula80/Currency_Exchange" rel="">Application</a></button>
-            </div>
-            <!-- Edn Resume Item -->
-
-            <!-- <div class="resume-item">
-              <h4>Bachelor of Fine Arts &amp; Graphic Design</h4>
-              <h5>2010 - 2014</h5>
-              <p><em>Rochester Institute of Technology, Rochester, NY</em></p>
-              <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem Earum molestiae consequatur neque etlon sader mart dila</p>
-            </div>Edn Resume Item -->
-
+            </div><!-- End Resume Item -->
           </div>
 
-          <!-- <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <h3 class="resume-title">Professional Experience</h3>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <h3 class="resume-title">Education</h3>
             <div class="resume-item">
-              <h4>Senior graphic design specialist</h4>
-              <h5>2019 - Present</h5>
-              <p><em>Experion, New York, NY </em></p>
-              <ul>
-                <li>Lead in the design, development, and implementation of the graphic, layout, and production communication materials</li>
-                <li>Delegate tasks to the 7 members of the design team and provide counsel on all aspects of the project. </li>
-                <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
-                <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li>
-              </ul>
-            </div>Edn Resume Item -->
-<!-- 
-            <div class="resume-item">
-              <h4>Graphic design specialist</h4>
-              <h5>2017 - 2018</h5>
-              <p><em>Stepping Stone Advertising, New York, NY</em></p>
-              <ul>
-                <li>Developed numerous marketing programs (logos, brochures,infographics, presentations, and advertisements).</li>
-                <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                <li>Recommended and consulted with clients on the most appropriate graphic design</li>
-                <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-              </ul>
-            </div>Edn Resume Item -->
-
-          <!-- </div>
+              <h4>B-Tech in Information Technology &amp; Web Developer</h4>
+              <h5>2023 - Pursuing</h5>
+              <p><em>SKN Sinhgad Institute of Technology, Lonavala</em></p>
+              <p>Eager to apply academic knowledge and hands-on coding experience to real-world projects, while continuously learning and growing as a developer.</p>
+            </div><!-- End Resume Item -->
+          </div>
 
         </div>
 
-      </div> -->
+      </div>
 
-    <!-- </section>/Resume Section -->
+    </section><!-- /Resume Section -->
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Projects</h2>
+        <p>Interactive applications and platforms built with modern web technologies, AI integrations, and responsive UI.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-3d" data-tilt-3d>
+              <div class="project-card-glow"></div>
+              <div class="project-card-inner">
+                <div class="project-card-top">
+                  <span class="project-icon"><i class="bi bi-graph-up-arrow"></i></span>
+                  <span class="project-tag">AI &amp; FinTech</span>
+                </div>
+                <h4>AI Stock Analysis Platform</h4>
+                <p>Developed an AI-powered stock analysis platform that leverages machine learning and financial data to predict stock trends, analyze market sentiment, and provide data-driven investment insights through interactive visualizations and real-time analytics.</p>
+                <div class="project-card-footer">
+                  <a href="https://stack-saas.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-btn">
+                    <span>Launch App</span> <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Project Card -->
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="project-card-3d" data-tilt-3d>
+              <div class="project-card-glow"></div>
+              <div class="project-card-inner">
+                <div class="project-card-top">
+                  <span class="project-icon"><i class="bi bi-mortarboard"></i></span>
+                  <span class="project-tag">AI Mentoring</span>
+                </div>
+                <h4>EngiMentor</h4>
+                <p>Developed EngiMentor, an AI-powered mentoring platform that provides personalized career guidance, skill development roadmaps, project recommendations, and learning resources for engineering students.</p>
+                <div class="project-card-footer">
+                  <a href="https://github.com/Manohar-Vemula80/EngiMentor" target="_blank" rel="noopener noreferrer" class="project-btn">
+                    <span>View Project</span> <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Project Card -->
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-card-3d" data-tilt-3d>
+              <div class="project-card-glow"></div>
+              <div class="project-card-inner">
+                <div class="project-card-top">
+                  <span class="project-icon"><i class="bi bi-currency-exchange"></i></span>
+                  <span class="project-tag">Real-Time API</span>
+                </div>
+                <h4>Currency Exchange App</h4>
+                <p>Developed a real-time Currency Exchange App that integrates live exchange rate APIs to provide accurate multi-currency conversions through a responsive and user-friendly interface.</p>
+                <div class="project-card-footer">
+                  <a href="https://github.com/Manohar-Vemula80/Currency_Exchange" target="_blank" rel="noopener noreferrer" class="project-btn">
+                    <span>View Project</span> <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Project Card -->
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="project-card-3d" data-tilt-3d>
+              <div class="project-card-glow"></div>
+              <div class="project-card-inner">
+                <div class="project-card-top">
+                  <span class="project-icon"><i class="bi bi-window-stack"></i></span>
+                  <span class="project-tag">Personal Web</span>
+                </div>
+                <h4>Portfolio</h4>
+                <p>A curated collection of my best work, skills, and accomplishments that showcases what I can do—demonstrating my experience and talent to potential employers, clients, and collaborators.</p>
+                <div class="project-card-footer">
+                  <a href="https://manoharvemula57.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="project-btn">
+                    <span>Launch App</span> <i class="bi bi-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Project Card -->
+
+        </div>
+      </div>
+
+    </section><!-- /Projects Section -->
 
     <!-- Portfolio Section
     <section id="portfolio" class="portfolio section light-background">
