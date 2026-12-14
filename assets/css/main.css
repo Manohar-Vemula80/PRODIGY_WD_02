@@ -1320,14 +1320,267 @@ section,
 
 .navmenu a {
   border-radius: 10px;
-  margin: 2px 0;
-  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+  margin: 3px 0;
+  padding: 12px 14px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease, color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.navmenu a span {
+  flex: 1;
+}
+
+.navmenu a .nav-arrow {
+  font-size: 12px;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
 .navmenu a:hover,
 .navmenu a.active {
-  background: rgba(20, 157, 221, 0.12);
+  background: linear-gradient(90deg, rgba(20, 157, 221, 0.22), rgba(99, 102, 241, 0.08));
   transform: translateX(6px);
+  box-shadow: inset 3px 0 0 #00d2ff;
+}
+
+.navmenu a:hover .nav-arrow,
+.navmenu a.active .nav-arrow {
+  opacity: 1;
+  transform: translateX(0);
+  color: #00d2ff;
+}
+
+.sidebar-status {
+  margin-bottom: 18px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(0, 210, 255, 0.28);
+}
+
+/* Hero Tech Chips & Scroll Indicator */
+.hero-tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.tech-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #e0f2fe;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(125, 211, 252, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.tech-chip:hover {
+  transform: translateY(-4px) scale(1.04);
+  border-color: #00d2ff;
+  box-shadow: 0 8px 20px rgba(0, 210, 255, 0.28);
+}
+
+.tech-chip i {
+  color: #38bdf8;
+}
+
+.hero-scroll-down {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  width: 28px;
+  height: 46px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.hero-scroll-down:hover {
+  border-color: #00d2ff;
+}
+
+.mouse-wheel {
+  width: 4px;
+  height: 9px;
+  border-radius: 4px;
+  background: #00d2ff;
+  animation: scroll-wheel 1.6s infinite;
+}
+
+@keyframes scroll-wheel {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+/* About 3D Info Cards */
+.about-info-grid {
+  margin-top: 8px;
+}
+
+.about-info-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #f8fbfe;
+  border: 1px solid rgba(20, 157, 221, 0.14);
+  box-shadow: 0 6px 18px rgba(5, 13, 24, 0.04);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.about-info-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(20, 157, 221, 0.45);
+  box-shadow: 0 12px 26px rgba(20, 157, 221, 0.14);
+}
+
+.about-info-card i {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #ffffff;
+  background: var(--accent-gradient);
+  flex-shrink: 0;
+}
+
+.about-info-card strong {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #64748b;
+}
+
+.about-info-card span {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--heading-color);
+  word-break: break-word;
+}
+
+/* 3D Skill Cards */
+.skill-card-3d {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px 20px 10px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(20, 157, 221, 0.12);
+  box-shadow: 0 10px 26px rgba(5, 13, 24, 0.05);
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease-out, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.skill-card-3d:hover {
+  border-color: rgba(20, 157, 221, 0.4);
+  box-shadow: 0 16px 34px rgba(20, 157, 221, 0.15);
+}
+
+.skill-icon {
+  color: var(--accent-color);
+  margin-right: 6px;
+  font-size: 16px;
+}
+
+/* Project Live Badges & Tech Stack Pills */
+.project-badges {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.12);
+  color: #059669;
+}
+
+.live-badge .pulse-dot {
+  background: #10b981;
+  width: 7px;
+  height: 7px;
+}
+
+.project-tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  transform: translateZ(18px);
+}
+
+.project-tech-stack span {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 11px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+/* Contact Card & Input Micro-animations */
+.contact .info-item {
+  padding: 12px;
+  border-radius: 12px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.contact .info-item:hover {
+  transform: translateX(6px);
+  background: rgba(20, 157, 221, 0.06);
+}
+
+.contact .php-email-form .form-control {
+  border-radius: 10px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact .php-email-form .form-control:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 4px rgba(20, 157, 221, 0.15);
 }
 
 /* Hero 3D Canvas & Content */
