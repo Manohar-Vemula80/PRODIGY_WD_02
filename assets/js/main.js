@@ -15,11 +15,16 @@
   const headerToggleBtn = document.querySelector('.header-toggle');
 
   function headerToggle() {
-    document.querySelector('#header').classList.toggle('header-show');
-    headerToggleBtn.classList.toggle('bi-list');
-    headerToggleBtn.classList.toggle('bi-x');
+    const header = document.querySelector('#header');
+    if (!header || !headerToggleBtn) return;
+    header.classList.toggle('header-show');
+    const icon = headerToggleBtn.querySelector('i') || headerToggleBtn;
+    icon.classList.toggle('bi-list');
+    icon.classList.toggle('bi-x');
   }
-  headerToggleBtn.addEventListener('click', headerToggle);
+  if (headerToggleBtn) {
+    headerToggleBtn.addEventListener('click', headerToggle);
+  }
 
   /**
    * Hide mobile nav on same-page/hash links
@@ -670,6 +675,62 @@
         });
       }, { passive: true });
     }
+  }
+
+  /**
+   * About Me Interactive Story Tabs
+   */
+  const storyTabs = document.querySelectorAll('.story-tab');
+  const storyPanels = document.querySelectorAll('.story-panel');
+  if (storyTabs.length && storyPanels.length) {
+    storyTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const targetId = `story-${tab.dataset.story}`;
+        storyTabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        storyPanels.forEach(p => p.classList.remove('active'));
+
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        const nextPanel = document.getElementById(targetId);
+        if (nextPanel) nextPanel.classList.add('active');
+      });
+    });
+  }
+
+  /**
+   * Animated Stat Counters on Scroll
+   */
+  const counterEls = document.querySelectorAll('.counter-num[data-target]');
+  if (counterEls.length && 'IntersectionObserver' in window) {
+    const counterObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseInt(el.dataset.target, 10);
+        if (isNaN(target)) return;
+        obs.unobserve(el);
+
+        if (prefersReducedMotion) {
+          el.textContent = target;
+          return;
+        }
+
+        const duration = 900;
+        const startTime = performance.now();
+        function tick(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(eased * target);
+          if (progress < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.4 });
+
+    counterEls.forEach(el => counterObserver.observe(el));
   }
 
 })();

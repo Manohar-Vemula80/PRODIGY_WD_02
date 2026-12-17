@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Manohar Vemula Portfolio</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+  <title>Manohar Vemula — Fullstack Developer &amp; UI Portfolio</title>
+  <meta content="Manohar Bhumaiah Vemula — Fullstack Developer, B-Tech IT student, building dynamic web applications, AI platforms, and interactive 3D interfaces." name="description">
+  <meta content="Manohar Vemula, Portfolio, Fullstack Developer, React, C++ DSA, Python, Core Java" name="keywords">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -15,7 +15,7 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -26,180 +26,256 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
-<body class="index-page">
+<body class="index-page dark-bento-theme">
   <div id="scroll-progress" aria-hidden="true"></div>
   <div id="cursor-glow" aria-hidden="true"></div>
   <canvas id="cursor-trail-canvas" aria-hidden="true"></canvas>
   <div id="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
   <div id="cursor-dot" aria-hidden="true"></div>
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
+  <!-- Floating Top Glass Navbar (Dribbble Editorial Style) -->
+  <header id="header" class="bento-topbar">
+    <div class="container">
+      <div class="topbar-glass">
+        <a href="#hero" class="topbar-brand">
+          <span class="brand-dot"></span>
+          <span>MV<span class="brand-accent">.</span></span>
+        </a>
 
-    <div class="profile-img">
-      <img src="assets/img/manohar.photo.jpg" alt="" class="img-fluid rounded-circle">
+        <nav id="navmenu" class="navmenu bento-nav">
+          <ul>
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="topbar-actions">
+          <a href="https://github.com/Manohar-Vemula80" target="_blank" rel="noopener noreferrer" class="topbar-icon" title="GitHub" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/manohar-vemula-946496313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="topbar-icon" title="LinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#contact" class="topbar-cta">Let's Talk <i class="bi bi-arrow-up-right"></i></a>
+          <button type="button" class="header-toggle d-lg-none" aria-label="Toggle navigation">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
     </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Manohar Vemula</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://github.com/Manohar-Vemula80" target="_blank" rel="noopener noreferrer" class="github" title="GitHub"><i class="bi bi-github"></i></a>
-      <a href="https://www.instagram.com/_money03_/profilecard/?igsh=MTZhcTFycm9nbDEzMg==" target="_blank" rel="noopener noreferrer" class="instagram" title="Instagram"><i class="bi bi-instagram"></i></a>
-      <a href="https://www.linkedin.com/in/manohar-vemula-946496313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" class="linkedin" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
-    </div>
-
-    <div class="sidebar-status text-center">
-      <span class="status-pill"><span class="pulse-dot"></span> Available for Projects</span>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span><i class="bi bi-chevron-right nav-arrow"></i></a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span><i class="bi bi-chevron-right nav-arrow"></i></a></li>
-        <li><a href="#skills"><i class="bi bi-lightning-charge navicon"></i><span>Skills</span><i class="bi bi-chevron-right nav-arrow"></i></a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span><i class="bi bi-chevron-right nav-arrow"></i></a></li>
-        <li><a href="#projects"><i class="bi bi-box-seam navicon"></i><span>Projects</span><i class="bi bi-chevron-right nav-arrow"></i></a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span><i class="bi bi-chevron-right nav-arrow"></i></a></li>
-      </ul>
-    </nav>
-
   </header>
 
-  <main class="main">
+  <main class="main bento-main">
 
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
-
       <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="hero-aurora" aria-hidden="true"></div>
       <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
       <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
       <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
 
-      <div class="container hero-content-3d" data-aos="fade-up" data-aos-delay="100">
-        <div class="hero-badge"><span class="pulse-dot"></span> Fullstack Developer &amp; B-Tech IT</div>
-        <h2 class="hero-name-glitch" data-text="Manohar Vemula">Manohar Vemula</h2>
-        <p>I'm <span class="typed" data-typed-items="Designer, Developer, Fullstack Engineer, Problem Solver">Designer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
-        <div class="hero-tech-chips">
-          <span class="tech-chip"><i class="bi bi-code-slash"></i> Fullstack</span>
-          <span class="tech-chip"><i class="bi bi-cpu"></i> C++ DSA</span>
-          <span class="tech-chip"><i class="bi bi-filetype-jsx"></i> React</span>
-          <span class="tech-chip"><i class="bi bi-filetype-py"></i> Python</span>
-          <span class="tech-chip"><i class="bi bi-cup-hot"></i> Core Java</span>
+      <div class="container hero-content-3d" data-aos="fade-up" data-aos-delay="80">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>Available for Projects &bull; B-Tech IT</span>
         </div>
+
+        <h2 class="hero-name-glitch" data-text="Manohar Vemula">Manohar Vemula</h2>
+
+        <p class="hero-subtitle">
+          I'm a <span class="typed" data-typed-items="Fullstack Developer, UI &amp; Motion Designer, C++ DSA Problem Solver, Tech Innovator">Fullstack Developer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span>
+        </p>
+
         <div class="hero-actions">
-          <a href="#projects" class="btn-3d-primary"><i class="bi bi-rocket-takeoff"></i> View Projects</a>
-          <a href="#contact" class="btn-3d-ghost"><i class="bi bi-chat-dots"></i> Contact Me</a>
+          <a href="#about" class="btn-3d-primary"><i class="bi bi-person-lines-fill"></i> About Me</a>
+          <a href="#projects" class="btn-3d-ghost"><i class="bi bi-rocket-takeoff"></i> Explore Projects</a>
+        </div>
+
+        <!-- Infinite Kinetic Tech Marquee -->
+        <div class="tech-marquee" aria-label="Core Technologies">
+          <div class="tech-marquee-track">
+            <span class="tech-chip"><i class="bi bi-filetype-html"></i> HTML5</span>
+            <span class="tech-chip"><i class="bi bi-filetype-css"></i> CSS3 &amp; Motion</span>
+            <span class="tech-chip"><i class="bi bi-filetype-js"></i> JavaScript</span>
+            <span class="tech-chip"><i class="bi bi-filetype-jsx"></i> React</span>
+            <span class="tech-chip"><i class="bi bi-cpu"></i> DSA in C++</span>
+            <span class="tech-chip"><i class="bi bi-filetype-py"></i> Python</span>
+            <span class="tech-chip"><i class="bi bi-cup-hot"></i> Core Java</span>
+            <span class="tech-chip"><i class="bi bi-layers"></i> Fullstack</span>
+            <!-- Duplicate for seamless infinite loop -->
+            <span class="tech-chip"><i class="bi bi-filetype-html"></i> HTML5</span>
+            <span class="tech-chip"><i class="bi bi-filetype-css"></i> CSS3 &amp; Motion</span>
+            <span class="tech-chip"><i class="bi bi-filetype-js"></i> JavaScript</span>
+            <span class="tech-chip"><i class="bi bi-filetype-jsx"></i> React</span>
+            <span class="tech-chip"><i class="bi bi-cpu"></i> DSA in C++</span>
+            <span class="tech-chip"><i class="bi bi-filetype-py"></i> Python</span>
+            <span class="tech-chip"><i class="bi bi-cup-hot"></i> Core Java</span>
+            <span class="tech-chip"><i class="bi bi-layers"></i> Fullstack</span>
+          </div>
         </div>
       </div>
 
       <a href="#about" class="hero-scroll-down" aria-label="Scroll to About">
         <span class="mouse-wheel"></span>
       </a>
-
     </section><!-- /Hero Section -->
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-
-      <!-- Section Title -->
+    <!-- About Me Section (Dribbble-Style Bento Storytelling & Choreographed Animation) -->
+    <section id="about" class="about section bento-section">
       <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
-        <p> Web developer and B-Tech student, skilled in building dynamic web applications and mastering technologies like Fullstack Development, DSA in C++, Python, and Core Java. Eager to apply academic knowledge and hands-on experience to solve real-world problems and grow as a professional in the tech industry</p>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4 justify-content-center align-items-center">
-          <div class="col-lg-4">
-            <div class="about-img-3d-wrap" data-tilt-3d>
-              <div class="about-img-shine" aria-hidden="true"></div>
-              <img src="assets/img/manohar.photo.jpg" class="img-fluid about-img-3d" alt="Manohar Vemula">
-              <div class="about-floating-badge">
-                <i class="bi bi-code-square"></i>
-                <span>Fullstack Dev</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-8 content">
-            <h2> Designer &amp; Web Developer.</h2>
-            <p class="fst-italic py-3">
-              I am Manohar Bhumaiah Vemula   
-            </p>
-            <div class="row g-3 about-info-grid">
-              <div class="col-md-6">
-                <div class="about-info-card">
-                  <i class="bi bi-calendar-event"></i>
-                  <div><strong>Birthday</strong><span>3 Sep 2006</span></div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="about-info-card">
-                  <i class="bi bi-person-badge"></i>
-                  <div><strong>Age</strong><span>20</span></div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="about-info-card">
-                  <i class="bi bi-telephone"></i>
-                  <div><strong>Phone</strong><span>8668797704</span></div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="about-info-card">
-                  <i class="bi bi-mortarboard"></i>
-                  <div><strong>Degree</strong><span>B-Tech (IT)</span></div>
-                </div>
-              </div>
-              <div class="col-12">
-                <div class="about-info-card">
-                  <i class="bi bi-envelope-at"></i>
-                  <div><strong>Email</strong><span>manoharvemula57@gmail.com</span></div>
-                </div>
-              </div>
-            </div>
-            <p class="py-3">
-              I am a dedicated and passionate student currently pursuing my education at SKN Sinhgad Institute of Technology and Science, where I am honing my skills and knowledge in Information Technology. Being part of this prestigious institution has provided me with a strong academic foundation, hands-on learning experiences, and opportunities to collaborate on innovative projects. I am committed to applying my education and skills to solve real-world challenges and contribute meaningfully to my field.
-            </p>
-          </div>
-        </div>
-
+        <span class="section-eyebrow">01 // ABOUT ME</span>
+        <h2>Crafting Code With Motion &amp; Purpose</h2>
+        <p>Web developer and B-Tech student, skilled in building dynamic web applications and mastering Fullstack Development, DSA in C++, Python, and Core Java.</p>
       </div>
 
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+
+          <!-- Bento Card 1: Single Portrait Photo with 3D Holographic Frame -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="bento-card bento-portrait-card h-100">
+              <div class="about-img-3d-wrap" data-tilt-3d>
+                <div class="about-img-shine" aria-hidden="true"></div>
+                <img src="assets/img/manohar.photo.jpg" class="img-fluid about-img-3d" alt="Manohar Vemula">
+                <div class="about-floating-badge">
+                  <span class="pulse-dot"></span>
+                  <span>Fullstack Dev</span>
+                </div>
+              </div>
+
+              <div class="portrait-meta">
+                <h3>Manohar Bhumaiah Vemula</h3>
+                <p>B-Tech (IT) &bull; SKN Sinhgad Institute</p>
+                <div class="portrait-socials">
+                  <a href="https://github.com/Manohar-Vemula80" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="bi bi-github"></i></a>
+                  <a href="https://www.instagram.com/_money03_/profilecard/?igsh=MTZhcTFycm9nbDEzMg==" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="https://www.linkedin.com/in/manohar-vemula-946496313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bento Card 2: Interactive Animated Story & Personal Info -->
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="180">
+            <div class="bento-card bento-story-card h-100">
+              <div class="story-header">
+                <span class="story-tag"><i class="bi bi-sparkles"></i> Designer &amp; Web Developer</span>
+                <div class="story-tabs" role="tablist" aria-label="About Me Story">
+                  <button type="button" class="story-tab active" data-story="journey" role="tab" aria-selected="true">01. Journey</button>
+                  <button type="button" class="story-tab" data-story="education" role="tab" aria-selected="false">02. Education</button>
+                  <button type="button" class="story-tab" data-story="focus" role="tab" aria-selected="false">03. Focus</button>
+                </div>
+              </div>
+
+              <div class="story-panels">
+                <div class="story-panel active" id="story-journey" role="tabpanel">
+                  <h3 class="story-headline">Building <span class="text-gradient">dynamic web apps</span> &amp; solving real-world problems.</h3>
+                  <p class="story-body">
+                    I am <strong>Manohar Bhumaiah Vemula</strong>, a passionate web developer and B-Tech student skilled in Fullstack Development, DSA in C++, Python, and Core Java. I love turning complex ideas into smooth, interactive digital products.
+                  </p>
+                </div>
+
+                <div class="story-panel" id="story-education" role="tabpanel">
+                  <h3 class="story-headline">Growing at <span class="text-gradient">SKN Sinhgad Institute</span> of Technology &amp; Science.</h3>
+                  <p class="story-body">
+                    Currently pursuing my B-Tech in Information Technology (2023 &ndash; Pursuing) in Lonavala. Being part of this institution has given me a strong academic foundation, hands-on coding experience, and collaborative project opportunities.
+                  </p>
+                </div>
+
+                <div class="story-panel" id="story-focus" role="tabpanel">
+                  <h3 class="story-headline">Blending <span class="text-gradient">interactive UI</span> with scalable backend logic.</h3>
+                  <p class="story-body">
+                    From AI-powered FinTech dashboards and engineering mentoring platforms to real-time currency exchange apps, I focus on clean architecture, responsive interfaces, and memorable motion design.
+                  </p>
+                </div>
+              </div>
+
+              <div class="row g-3 about-info-grid mt-2">
+                <div class="col-sm-6 col-md-4">
+                  <div class="about-info-card">
+                    <i class="bi bi-calendar-event"></i>
+                    <div><strong>Birthday</strong><span>3 Sep 2006</span></div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <div class="about-info-card">
+                    <i class="bi bi-person-badge"></i>
+                    <div><strong>Age</strong><span>20</span></div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <div class="about-info-card">
+                    <i class="bi bi-mortarboard"></i>
+                    <div><strong>Degree</strong><span>B-Tech (IT)</span></div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-md-4">
+                  <div class="about-info-card">
+                    <i class="bi bi-telephone"></i>
+                    <div><strong>Phone</strong><span>8668797704</span></div>
+                  </div>
+                </div>
+                <div class="col-sm-12 col-md-8">
+                  <div class="about-info-card">
+                    <i class="bi bi-envelope-at"></i>
+                    <div><strong>Email</strong><span>manoharvemula57@gmail.com</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bento Row 2: Animated Highlight Stat Cards -->
+        <div class="row g-4 mt-1">
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="bento-stat-card" data-tilt-3d>
+              <div class="stat-icon"><i class="bi bi-rocket-takeoff"></i></div>
+              <div class="stat-value"><span class="counter-num" data-target="4">4</span>+</div>
+              <div class="stat-label">Live Projects Deployed</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="180">
+            <div class="bento-stat-card" data-tilt-3d>
+              <div class="stat-icon"><i class="bi bi-code-slash"></i></div>
+              <div class="stat-value"><span class="counter-num" data-target="6">6</span>+</div>
+              <div class="stat-label">Core Tech Stacks</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="260">
+            <div class="bento-stat-card" data-tilt-3d>
+              <div class="stat-icon"><i class="bi bi-geo-alt"></i></div>
+              <div class="stat-value">Mumbai</div>
+              <div class="stat-label">Bhiwandi, Maharashtra</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="340">
+            <div class="bento-stat-card" data-tilt-3d>
+              <div class="stat-icon"><i class="bi bi-lightning-charge"></i></div>
+              <div class="stat-value"><span class="counter-num" data-target="100">100</span>%</div>
+              <div class="stat-label">Motion &amp; Code Craft</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section><!-- /About Section -->
 
-    <!-- Stats Section -->
-   
-
     <!-- Skills Section -->
-    <section id="skills" class="skills section light-background">
-
-      <!-- Section Title -->
+    <section id="skills" class="skills section bento-section-alt">
       <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>FullStack , DSA in C++</p>
-      </div><!-- End Section Title -->
+        <span class="section-eyebrow">02 // CAPABILITIES</span>
+        <h2>Technical Skills</h2>
+        <p>Fullstack Development, Data Structures &amp; Algorithms in C++, Python, and Core Java</p>
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
         <div class="row skills-content skills-animation g-4">
 
           <div class="col-lg-6">
-
             <div class="skill-card-3d" data-tilt-3d>
               <div class="progress">
                 <span class="skill"><span><i class="bi bi-filetype-html skill-icon"></i> HTML</span> <i class="val">100%</i></span>
@@ -207,7 +283,7 @@
                   <div class="progress-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
                 </div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
             <div class="skill-card-3d" data-tilt-3d>
               <div class="progress">
@@ -216,7 +292,7 @@
                   <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
                 </div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
             <div class="skill-card-3d" data-tilt-3d>
               <div class="progress">
@@ -225,12 +301,10 @@
                   <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
                 </div>
               </div>
-            </div><!-- End Skills Item -->
-
+            </div>
           </div>
 
           <div class="col-lg-6">
-
             <div class="skill-card-3d" data-tilt-3d>
               <div class="progress">
                 <span class="skill"><span><i class="bi bi-filetype-jsx skill-icon"></i> React</span> <i class="val">80%</i></span>
@@ -238,7 +312,7 @@
                   <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
                 </div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
             <div class="skill-card-3d" data-tilt-3d>
               <div class="progress">
@@ -247,7 +321,7 @@
                   <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
                 </div>
               </div>
-            </div><!-- End Skills Item -->
+            </div>
 
             <div class="skill-card-3d" data-tilt-3d>
               <div class="progress">
@@ -256,32 +330,25 @@
                   <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
                 </div>
               </div>
-            </div><!-- End Skills Item -->
-
+            </div>
           </div>
 
         </div>
-
       </div>
-
     </section><!-- /Skills Section -->
 
     <!-- Resume Section -->
-    <section id="resume" class="resume section">
-
-      <!-- Section Title -->
+    <section id="resume" class="resume section bento-section">
       <div class="container section-title" data-aos="fade-up">
-        <h2>Resume</h2>
-        <p> Fullstack Developer proficient in building scalable web applications, with strong expertise in Data Structures & Algorithms (DSA) using C++. Skilled in Python and Core Java for backend development, and adept at creating seamless frontend experiences using modern frameworks</p>
-      </div><!-- End Section Title -->
+        <span class="section-eyebrow">03 // BACKGROUND</span>
+        <h2>Resume &amp; Education</h2>
+        <p>Fullstack Developer proficient in building scalable web applications, with strong expertise in Data Structures &amp; Algorithms (DSA) using C++. Skilled in Python and Core Java for backend development, and adept at creating seamless frontend experiences.</p>
+      </div>
 
       <div class="container">
-
-        <div class="row">
-
+        <div class="row g-4">
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
             <h3 class="resume-title">Summary</h3>
-
             <div class="resume-item pb-0">
               <h4>Manohar Vemula</h4>
               <p><em>Fullstack Developer proficient in building scalable web applications, with strong expertise in Data Structures &amp; Algorithms (DSA) using C++. Skilled in Python and Core Java for backend development, and adept at creating seamless frontend experiences using modern frameworks.</em></p>
@@ -290,7 +357,7 @@
                 <li>8668797704</li>
                 <li>manoharvemula57@gmail.com</li>
               </ul>
-            </div><!-- End Resume Item -->
+            </div>
           </div>
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
@@ -300,23 +367,19 @@
               <h5>2023 - Pursuing</h5>
               <p><em>SKN Sinhgad Institute of Technology, Lonavala</em></p>
               <p>Eager to apply academic knowledge and hands-on coding experience to real-world projects, while continuously learning and growing as a developer.</p>
-            </div><!-- End Resume Item -->
+            </div>
           </div>
-
         </div>
-
       </div>
-
     </section><!-- /Resume Section -->
 
     <!-- Projects Section -->
-    <section id="projects" class="projects section light-background">
-
-      <!-- Section Title -->
+    <section id="projects" class="projects section bento-section-alt">
       <div class="container section-title" data-aos="fade-up">
-        <h2>Projects</h2>
+        <span class="section-eyebrow">04 // SELECTED WORK</span>
+        <h2>Featured Projects</h2>
         <p>Interactive applications and platforms built with modern web technologies, AI integrations, and responsive UI.</p>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container">
         <div class="row gy-4">
@@ -344,7 +407,7 @@
                 </div>
               </div>
             </div>
-          </div><!-- End Project Card -->
+          </div>
 
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="project-card-3d" data-tilt-3d>
@@ -369,7 +432,7 @@
                 </div>
               </div>
             </div>
-          </div><!-- End Project Card -->
+          </div>
 
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="project-card-3d" data-tilt-3d>
@@ -394,7 +457,7 @@
                 </div>
               </div>
             </div>
-          </div><!-- End Project Card -->
+          </div>
 
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
             <div class="project-card-3d" data-tilt-3d>
@@ -419,416 +482,56 @@
                 </div>
               </div>
             </div>
-          </div><!-- End Project Card -->
+          </div>
 
         </div>
       </div>
-
     </section><!-- /Projects Section -->
 
-    <!-- Portfolio Section
-    <section id="portfolio" class="portfolio section light-background">
-
-      Section Title
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Portfolio</h2>
-        <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-      </div>End Section Title
-
-      <div class="container">
-
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
-
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-app">App</li>
-            <li data-filter=".filter-product">Product</li>
-            <li data-filter=".filter-branding">Branding</li>
-            <li data-filter=".filter-books">Books</li>
-          </ul>End Portfolio Filters
-
-          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>App 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/app-1.jpg" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/product-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Product 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/product-1.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/branding-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Branding 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/branding-1.jpg" title="Branding 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/books-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Books 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/books-1.jpg" title="Branding 1" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>App 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/app-2.jpg" title="App 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/product-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Product 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/product-2.jpg" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/branding-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Branding 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/branding-2.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/books-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Books 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/books-2.jpg" title="Branding 2" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/app-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>App 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/app-3.jpg" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/product-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Product 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/product-3.jpg" title="Product 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/branding-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Branding 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/branding-3.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/books-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Books 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/portfolio/books-3.jpg" title="Branding 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div>End Portfolio Item
-
-          </div>End Portfolio Container
-
-        </div>
-
-      </div>
-
-    </section>/Portfolio Section -->
-
-    <!-- Services Section -->
-    <!-- <section id="services" class="services section">
-
-      Section Title
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Services</h2>
-        <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-      </div>End Section Title
-
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon flex-shrink-0"><i class="bi bi-briefcase"></i></div>
-            <div>
-              <h4 class="title"><a href="service-details.html" class="stretched-link">Lorem Ipsum</a></h4>
-              <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</p>
-            </div>
-          </div>
-          End Service Item
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon flex-shrink-0"><i class="bi bi-card-checklist"></i></div>
-            <div>
-              <h4 class="title"><a href="service-details.html" class="stretched-link">Dolor Sitema</a></h4>
-              <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata</p>
-            </div>
-          </div>End Service Item
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon flex-shrink-0"><i class="bi bi-bar-chart"></i></div>
-            <div>
-              <h4 class="title"><a href="service-details.html" class="stretched-link">Sed ut perspiciatis</a></h4>
-              <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur</p>
-            </div>
-          </div>End Service Item
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon flex-shrink-0"><i class="bi bi-binoculars"></i></div>
-            <div>
-              <h4 class="title"><a href="service-details.html" class="stretched-link">Magni Dolores</a></h4>
-              <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
-            </div>
-          </div>End Service Item
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon flex-shrink-0"><i class="bi bi-brightness-high"></i></div>
-            <div>
-              <h4 class="title"><a href="service-details.html" class="stretched-link">Nemo Enim</a></h4>
-              <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</p>
-            </div>
-          </div>End Service Item
-
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
-            <div class="icon flex-shrink-0"><i class="bi bi-calendar4-week"></i></div>
-            <div>
-              <h4 class="title"><a href="service-details.html" class="stretched-link">Eiusmod Tempor</a></h4>
-              <p class="description">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi</p>
-            </div>
-          </div>End Service Item
-
-        </div>
-
-      </div>
-
-    </section>/Services Section -->
-
-    <!-- Testimonials Section -->
-    <!-- <section id="testimonials" class="testimonials section light-background">
-
-      Section Title
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Testimonials</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
-      </div>End Section Title
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": {
-                "delay": 5000
-              },
-              "slidesPerView": "auto",
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              },
-              "breakpoints": {
-                "320": {
-                  "slidesPerView": 1,
-                  "spaceBetween": 40
-                },
-                "1200": {
-                  "slidesPerView": 3,
-                  "spaceBetween": 1
-                }
-              }
-            }
-          </script>
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Saul Goodman</h3>
-                <h4>Ceo &amp; Founder</h4>
-              </div>
-            </div>End testimonial item
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Sara Wilsson</h3>
-                <h4>Designer</h4>
-              </div>
-            </div>End testimonial item
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Jena Karlis</h3>
-                <h4>Store Owner</h4>
-              </div>
-            </div>End testimonial item
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Matt Brandon</h3>
-                <h4>Freelancer</h4>
-              </div>
-            </div>End testimonial item
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <p>
-                  <i class="bi bi-quote quote-icon-left"></i>
-                  <span>Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</span>
-                  <i class="bi bi-quote quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>John Larson</h3>
-                <h4>Entrepreneur</h4>
-              </div>
-            </div>End testimonial item
-
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-
-    </section>/Testimonials Section -->
-
     <!-- Contact Section -->
-    <section id="contact" class="contact section">
-
-      <!-- Section Title -->
+    <section id="contact" class="contact section bento-section">
       <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Contact to me with information of below given</p>
-      </div><!-- End Section Title -->
+        <span class="section-eyebrow">05 // GET IN TOUCH</span>
+        <h2>Contact Me</h2>
+        <p>Have a project in mind or want to collaborate? Reach out using the details below.</p>
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
-
         <div class="row gy-4">
 
           <div class="col-lg-5">
-
             <div class="info-wrap">
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="150">
                 <i class="bi bi-geo-alt flex-shrink-0"></i>
                 <div>
                   <h3>Address</h3>
                   <p>Bhiwandi, Mumbai, pin-code: 421302</p>
                 </div>
-              </div><!-- End Info Item -->
+              </div>
 
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="220">
                 <i class="bi bi-telephone flex-shrink-0"></i>
                 <div>
-                  <h3>Call Us</h3>
+                  <h3>Call Me</h3>
                   <p>8668797704</p>
                 </div>
-              </div><!-- End Info Item -->
+              </div>
 
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="290">
                 <i class="bi bi-envelope flex-shrink-0"></i>
                 <div>
-                  <h3>Email Us</h3>
+                  <h3>Email</h3>
                   <p>manoharvemula57@gmail.com</p>
                 </div>
-              </div><!-- End Info Item -->
+              </div>
 
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60223.78651637379!2d73.11526668755477!3d19.284198695420178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b51a66c5efb5%3A0xc948e5f1017fbe4f!2sBhiwandi%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1699632179629!5m2!1sen!2sin" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60223.78651637379!2d73.11526668755477!3d19.284198695420178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b51a66c5efb5%3A0xc948e5f1017fbe4f!2sBhiwandi%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1699632179629!5m2!1sen!2sin" frameborder="0" style="border:0; width: 100%; height: 250px; border-radius: 14px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
 
           <div class="col-lg-7">
             <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
               <div class="row gy-4">
-
                 <div class="col-md-6">
                   <label for="name-field" class="pb-2">Your Name</label>
                   <input type="text" name="name" id="name-field" class="form-control" required="">
@@ -846,40 +549,34 @@
 
                 <div class="col-md-12">
                   <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
+                  <textarea class="form-control" name="message" rows="8" id="message-field" required=""></textarea>
                 </div>
 
                 <div class="col-md-12 text-center">
                   <div class="loading">Loading</div>
                   <div class="error-message"></div>
                   <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
+                  <button type="submit">Send Message <i class="bi bi-send ms-1"></i></button>
                 </div>
-
               </div>
             </form>
-          </div><!-- End Contact Form -->
+          </div>
 
         </div>
-
       </div>
-
     </section><!-- /Contact Section -->
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-
+  <footer id="footer" class="footer position-relative bento-footer">
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Manohar Vemula</strong> <span>All Rights Reserved</span></p>
+      <div class="copyright text-center">
+        <p>&copy; <span>Copyright</span> <strong class="px-1 sitename">Manohar Vemula</strong> <span>All Rights Reserved</span></p>
       </div>
       <div class="credits">
         Built with <i class="bi bi-heart-fill text-danger"></i> by <a href="https://prodigy-wd-02-tau.vercel.app/" target="_blank" rel="noopener noreferrer">Manohar Vemula</a>
       </div>
     </div>
-
   </footer>
 
   <!-- Scroll Top -->
