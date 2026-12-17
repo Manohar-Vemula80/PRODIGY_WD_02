@@ -316,6 +316,18 @@
       }
     }
 
+    // Inner counter-rotating Octahedron
+    const octVerts = [
+      { x: 0, y: 0.55, z: 0 }, { x: 0, y: -0.55, z: 0 },
+      { x: 0.55, y: 0, z: 0 }, { x: -0.55, y: 0, z: 0 },
+      { x: 0, y: 0, z: 0.55 }, { x: 0, y: 0, z: -0.55 }
+    ];
+    const octEdges = [
+      [0, 2], [0, 3], [0, 4], [0, 5],
+      [1, 2], [1, 3], [1, 4], [1, 5],
+      [2, 4], [4, 3], [3, 5], [5, 2]
+    ];
+
     // 3D floating particles
     const particleCount = 65;
     const particles = Array.from({ length: particleCount }, () => ({
@@ -426,10 +438,238 @@
         ctx.fill();
       }
 
+      // Draw counter-rotating inner Octahedron
+      const projOct = octVerts.map(v => {
+        const rv = rotate3D(v, -ax * 1.4, -ay * 1.2, az * 1.5);
+        const perspective = 3.2 / (3.2 - rv.z);
+        return {
+          x: centerX + rv.x * radius * perspective,
+          y: centerY + rv.y * radius * perspective,
+          z: rv.z
+        };
+      });
+
+      for (const [i, j] of octEdges) {
+        const v1 = projOct[i];
+        const v2 = projOct[j];
+        ctx.beginPath();
+        ctx.moveTo(v1.x, v1.y);
+        ctx.lineTo(v2.x, v2.y);
+        ctx.strokeStyle = 'rgba(165, 180, 252, 0.52)';
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+      }
+
       requestAnimationFrame(render3D);
     }
 
     render3D();
+  }
+
+  /**
+   * Custom Animated Cursor, Particle Trail & Magnetic Interactions
+   */
+  const cursorGlow = document.getElementById('cursor-glow');
+  const cursorDot = document.getElementById('cursor-dot');
+  const cursorRing = document.getElementById('cursor-ring');
+  const cursorLabel = cursorRing ? cursorRing.querySelector('.cursor-label') : null;
+  const trailCanvas = document.getElementById('cursor-trail-canvas');
+  const isTouchDevice = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+
+  if (!isTouchDevice && !prefersReducedMotion && cursorDot && cursorRing) {
+    document.body.classList.add('custom-cursor-active');
+
+    let mouseX = window.innerWidth / 2;
+    let mouseY = window.innerHeight / 2;
+    let ringX = mouseX;
+    let ringY = mouseY;
+    let glowX = mouseX;
+    let glowY = mouseY;
+    let isVisible = false;
+
+    // Particle trail canvas setup
+    let tCtx = null;
+    const trailParticles = [];
+    const sparkColors = ['#00e5ff', '#38bdf8', '#818cf8', '#a5b4fc', '#ffffff'];
+
+    if (trailCanvas) {
+      tCtx = trailCanvas.getContext('2d');
+      const resizeTrail = () => {
+        trailCanvas.width = window.innerWidth;
+        trailCanvas.height = window.innerHeight;
+      };
+      resizeTrail();
+      window.addEventListener('resize', resizeTrail);
+    }
+
+    function spawnParticles(x, y, count, speedScale = 1, sizeScale = 1) {
+      if (!tCtx) return;
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = (Math.random() * 1.6 + 0.4) * speedScale;
+        trailParticles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          life: 1,
+          decay: Math.random() * 0.025 + 0.022,
+          size: (Math.random() * 2.4 + 1.2) * sizeScale,
+          color: sparkColors[Math.floor(Math.random() * sparkColors.length)]
+        });
+      }
+      if (trailParticles.length > 90) {
+        trailParticles.splice(0, trailParticles.length - 90);
+      }
+    }
+
+    let lastSpawnX = mouseX;
+    let lastSpawnY = mouseY;
+
+    window.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+
+      cursorDot.style.left = `${mouseX}px`;
+      cursorDot.style.top = `${mouseY}px`;
+
+      if (!isVisible) {
+        cursorDot.style.opacity = '1';
+        cursorRing.style.opacity = '1';
+        if (cursorGlow) cursorGlow.style.opacity = '1';
+        isVisible = true;
+      }
+
+      const dist = Math.hypot(mouseX - lastSpawnX, mouseY - lastSpawnY);
+      if (dist > 8) {
+        spawnParticles(mouseX, mouseY, 2, 0.7, 0.9);
+        lastSpawnX = mouseX;
+        lastSpawnY = mouseY;
+      }
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', () => {
+      cursorDot.style.opacity = '0';
+      cursorRing.style.opacity = '0';
+      if (cursorGlow) cursorGlow.style.opacity = '0';
+      isVisible = false;
+    });
+
+    window.addEventListener('mousedown', (e) => {
+      cursorRing.classList.add('is-clicking');
+      cursorDot.classList.add('is-clicking');
+      spawnParticles(e.clientX, e.clientY, 14, 2.6, 1.3);
+    });
+
+    window.addEventListener('mouseup', () => {
+      cursorRing.classList.remove('is-clicking');
+      cursorDot.classList.remove('is-clicking');
+    });
+
+    // Contextual hover states
+    const interactiveSelectors = 'a, button, .btn-3d-primary, .btn-3d-ghost, .project-btn, .scroll-top, .header-toggle';
+    const cardSelectors = '.project-card-3d, .about-img-3d-wrap';
+    const chipSelectors = '.tech-chip, .about-info-card, .social-links a, .resume-item';
+    const inputSelectors = 'input, textarea';
+
+    document.addEventListener('mouseover', (e) => {
+      const target = e.target;
+      if (!(target instanceof Element)) return;
+
+      if (target.closest(inputSelectors)) {
+        cursorRing.classList.add('is-text');
+        cursorRing.classList.remove('is-hover', 'is-card');
+        if (cursorLabel) cursorLabel.textContent = '';
+      } else if (target.closest(cardSelectors) && !target.closest('a, button')) {
+        cursorRing.classList.add('is-card');
+        cursorRing.classList.remove('is-hover', 'is-text');
+        if (cursorLabel) cursorLabel.textContent = target.closest('.project-card-3d') ? 'VIEW' : '3D';
+      } else if (target.closest(interactiveSelectors) || target.closest(chipSelectors)) {
+        cursorRing.classList.add('is-hover');
+        cursorRing.classList.remove('is-card', 'is-text');
+        if (cursorLabel) cursorLabel.textContent = '';
+      }
+    });
+
+    document.addEventListener('mouseout', (e) => {
+      const target = e.target;
+      if (!(target instanceof Element)) return;
+      if (target.closest(`${interactiveSelectors}, ${cardSelectors}, ${chipSelectors}, ${inputSelectors}`)) {
+        cursorRing.classList.remove('is-hover', 'is-card', 'is-text');
+        if (cursorLabel) cursorLabel.textContent = '';
+      }
+    });
+
+    function animateCursorLoop() {
+      ringX += (mouseX - ringX) * 0.18;
+      ringY += (mouseY - ringY) * 0.18;
+      cursorRing.style.left = `${ringX}px`;
+      cursorRing.style.top = `${ringY}px`;
+
+      if (cursorGlow) {
+        glowX += (mouseX - glowX) * 0.1;
+        glowY += (mouseY - glowY) * 0.1;
+        cursorGlow.style.left = `${glowX}px`;
+        cursorGlow.style.top = `${glowY}px`;
+      }
+
+      if (tCtx) {
+        tCtx.clearRect(0, 0, trailCanvas.width, trailCanvas.height);
+        for (let i = trailParticles.length - 1; i >= 0; i--) {
+          const p = trailParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vx *= 0.96;
+          p.vy *= 0.96;
+          p.life -= p.decay;
+
+          if (p.life <= 0) {
+            trailParticles.splice(i, 1);
+            continue;
+          }
+
+          tCtx.save();
+          tCtx.globalAlpha = p.life * 0.85;
+          tCtx.fillStyle = p.color;
+          tCtx.shadowColor = p.color;
+          tCtx.shadowBlur = 8;
+          tCtx.beginPath();
+          tCtx.arc(p.x, p.y, p.size * p.life, 0, Math.PI * 2);
+          tCtx.fill();
+          tCtx.restore();
+        }
+      }
+
+      requestAnimationFrame(animateCursorLoop);
+    }
+    animateCursorLoop();
+  }
+
+  if (!prefersReducedMotion) {
+    document.querySelectorAll('.btn-3d-primary, .btn-3d-ghost, .project-btn, .social-links a').forEach(btn => {
+      btn.addEventListener('mousemove', (e) => {
+        const rect = btn.getBoundingClientRect();
+        const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.22;
+        const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+        btn.style.transform = `translate(${dx.toFixed(1)}px, ${(dy - 3).toFixed(1)}px) scale(1.04)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+
+    // Subtle mouse parallax for hero orbs
+    const heroOrbs = document.querySelectorAll('.hero-orb');
+    if (heroOrbs.length) {
+      window.addEventListener('mousemove', (e) => {
+        const nx = (e.clientX / window.innerWidth - 0.5) * 2;
+        const ny = (e.clientY / window.innerHeight - 0.5) * 2;
+        heroOrbs.forEach((orb, idx) => {
+          const factor = idx === 0 ? 28 : -22;
+          orb.style.transform = `translate3d(${(nx * factor).toFixed(1)}px, ${(ny * factor).toFixed(1)}px, 0)`;
+        });
+      }, { passive: true });
+    }
   }
 
 })();

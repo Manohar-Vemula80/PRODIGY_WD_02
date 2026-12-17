@@ -38,6 +38,10 @@
 
 <body class="index-page">
   <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="cursor-glow" aria-hidden="true"></div>
+  <canvas id="cursor-trail-canvas" aria-hidden="true"></canvas>
+  <div id="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
 
   <header id="header" class="header dark-background d-flex flex-column">
     <i class="header-toggle d-xl-none bi bi-list"></i>
@@ -80,12 +84,15 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/manohar2.photo.jpg" alt="Manohar Vemula" data-aos="fade-in" class="hero-bg-img">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-aurora" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
       <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
 
       <div class="container hero-content-3d" data-aos="fade-up" data-aos-delay="100">
         <div class="hero-badge"><span class="pulse-dot"></span> Fullstack Developer &amp; B-Tech IT</div>
-        <h2>Manohar Vemula</h2>
+        <h2 class="hero-name-glitch" data-text="Manohar Vemula">Manohar Vemula</h2>
         <p>I'm <span class="typed" data-typed-items="Designer, Developer, Fullstack Engineer, Problem Solver">Designer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
         <div class="hero-tech-chips">
           <span class="tech-chip"><i class="bi bi-code-slash"></i> Fullstack</span>
@@ -120,7 +127,12 @@
         <div class="row gy-4 justify-content-center align-items-center">
           <div class="col-lg-4">
             <div class="about-img-3d-wrap" data-tilt-3d>
+              <div class="about-img-shine" aria-hidden="true"></div>
               <img src="assets/img/manohar.photo.jpg" class="img-fluid about-img-3d" alt="Manohar Vemula">
+              <div class="about-floating-badge">
+                <i class="bi bi-code-square"></i>
+                <span>Fullstack Dev</span>
+              </div>
             </div>
           </div>
           <div class="col-lg-8 content">
@@ -874,7 +886,12 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Preloader -->
-  <div id="preloader"></div>
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <span class="preloader-text">MV</span>
+    </div>
+  </div>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
