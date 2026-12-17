@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manohar Vemula — Resume</title>
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 48px;
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      background: #050811;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .toolbar a,
+    .toolbar button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-back {
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      border: 1px solid rgba(148, 163, 184, 0.25) !important;
+    }
+    .btn-print {
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      color: #040b14;
+      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3);
+    }
+    .toolbar a:hover, .toolbar button:hover {
+      transform: translateY(-2px);
+    }
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 44px 48px;
+      border-radius: 12px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #0f172a;
+    }
+    .contact-line {
+      font-size: 13.5px;
+      color: #334155;
+    }
+    .contact-line a {
+      color: #0284c7;
+      text-decoration: none;
+    }
+    h2 {
+      margin: 18px 0 8px;
+      padding-bottom: 4px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #0f172a;
+      border-bottom: 1.5px solid #cbd5e1;
+    }
+    p {
+      margin: 0 0 8px;
+      font-size: 13.8px;
+      color: #334155;
+    }
+    .row-between {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+    ul {
+      margin: 6px 0 10px;
+      padding-left: 20px;
+    }
+    li {
+      font-size: 13.6px;
+      color: #334155;
+      margin-bottom: 5px;
+    }
+    .sub-list {
+      margin-top: 4px;
+      margin-bottom: 6px;
+    }
+    footer.resume-foot {
+      margin-top: 24px;
+      padding-top: 10px;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #64748b;
+    }
+    @media (max-width: 640px) {
+      .page { padding: 26px 20px; }
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .toolbar { display: none; }
+      .page { box-shadow: none; border-radius: 0; padding: 20px 24px; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html#resume" class="btn-back"><i class="bi bi-arrow-left"></i> Back to Portfolio</a>
+    <button type="button" class="btn-print" onclick="window.print()"><i class="bi bi-download"></i> Download / Save PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Manohar VEMULA</h1>
+      <div class="contact-line">
+        <a href="mailto:manoharvemula57@gmail.com">manoharvemula57@gmail.com</a> |
+        (+91) 8668797704 |
+        LinkedIn: <a href="https://www.linkedin.com/in/manohar-vemula-946496313" target="_blank" rel="noopener noreferrer">Manohar-Vemula</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>Aspiring Full Stack Developer skilled in MERN stack (MongoDB, Express.js, React.js, Node.js) with hands-on experience in building scalable web applications, API integration, and cloud deployment using AWS.</p>
+    </section>
+
+    <section>
+      <h2>Internship</h2>
+      <div class="row-between">
+        <strong>Web Development Intern | Britwise Technology Private Limited</strong>
+        <strong>Duration: 3 Months</strong>
+      </div>
+      <p>Completed a 3-month Web Development Internship at Britwise Technology Private Limited.</p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Languages:</strong> JavaScript, HTML, CSS</li>
+        <li><strong>Full Stack Frameworks/Libraries:</strong> React.js, Node.js, Express.js, Tailwind CSS, Next.js</li>
+        <li><strong>Databases:</strong> MongoDB, Firebase</li>
+        <li><strong>Tools &amp; Platforms:</strong> Git/GitHub, Postman, AWS</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>B.Tech. in Information Technology</strong> | SKN Sinhgad Institute of Technology and Science, Lonavala (2023-2027)</li>
+        <li><strong>MHT-CET</strong> | 86.87% (2023)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Academic Projects</h2>
+      <ul>
+        <li>
+          <strong>AI Stock Analysis Platform</strong>
+          <ul class="sub-list">
+            <li>Built an AI-powered stock analysis platform with user authentication, payment integration, financial data aggregation, scoring algorithms, risk profiling, and AI-generated investment insights. Developed end-to-end backend workflows for data processing, stock evaluation, and analysis history management.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>EngiMentor</strong>
+          <ul class="sub-list">
+            <li>Developed EngiMentor, an AI-powered mentoring platform that provides personalized career guidance, skill development roadmaps, project recommendations, and learning resources for engineering students.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Currency Exchange App</strong>
+          <ul class="sub-list">
+            <li>Developed a real-time Currency Exchange App that integrates live exchange rate APIs to provide accurate multi-currency conversions through a responsive and user-friendly interface.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Achievements</h2>
+      <ul>
+        <li>Python for Data Science - NPTEL</li>
+        <li>Project Morpheus 2026</li>
+      </ul>
+    </section>
+
+    <footer class="resume-foot">
+      <span>Manohar Vemula — Resume</span>
+      <span>Page 1 of 1</span>
+    </footer>
+  </main>
+</body>
+</html>
