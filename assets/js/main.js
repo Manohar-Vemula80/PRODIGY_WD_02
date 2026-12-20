@@ -495,7 +495,7 @@
     // Particle trail canvas setup
     let tCtx = null;
     const trailParticles = [];
-    const sparkColors = ['#00e5ff', '#38bdf8', '#818cf8', '#a5b4fc', '#ffffff'];
+    const sparkColors = ['#6366f1', '#818cf8', '#a5b4fc', '#e0e7ff'];
 
     if (trailCanvas) {
       tCtx = trailCanvas.getContext('2d');
