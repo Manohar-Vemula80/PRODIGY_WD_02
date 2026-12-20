@@ -249,7 +249,8 @@
    * 3D Tilt effect on [data-tilt-3d] cards
    */
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!prefersReducedMotion) {
+  const isTouchDevice = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+  if (!prefersReducedMotion && !isTouchDevice) {
     document.querySelectorAll('[data-tilt-3d]').forEach(card => {
       const maxTilt = 10;
       card.addEventListener('mousemove', (e) => {
@@ -479,7 +480,6 @@
   const cursorRing = document.getElementById('cursor-ring');
   const cursorLabel = cursorRing ? cursorRing.querySelector('.cursor-label') : null;
   const trailCanvas = document.getElementById('cursor-trail-canvas');
-  const isTouchDevice = window.matchMedia('(hover: none), (pointer: coarse)').matches;
 
   if (!isTouchDevice && !prefersReducedMotion && cursorDot && cursorRing) {
     document.body.classList.add('custom-cursor-active');

@@ -4003,3 +4003,167 @@ body.dark-bento-theme #hero-3d-canvas {
     justify-self: end;
   }
 }
+
+
+/*--------------------------------------------------------------
+# Comprehensive Mobile & Tablet Responsiveness
+--------------------------------------------------------------*/
+body.dark-bento-theme section,
+body.dark-bento-theme .bento-main {
+  overflow-x: clip;
+}
+
+body.dark-bento-theme .tech-marquee {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 991px) {
+  body.dark-bento-theme .hero {
+    min-height: auto;
+    padding-top: 108px;
+    padding-bottom: 72px;
+  }
+
+  body.dark-bento-theme .hero-scroll-down {
+    display: none;
+  }
+
+  body.dark-bento-theme .hero-dashboard-card {
+    padding: 22px;
+  }
+
+  body.dark-bento-theme .bento-nav {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+  }
+
+  body.dark-bento-theme .bento-nav a {
+    display: block;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  body.dark-bento-theme .section-title {
+    padding-bottom: 34px;
+  }
+
+  body.dark-bento-theme .section-title p {
+    font-size: 15px;
+  }
+
+  body.dark-bento-theme .hero-name-glitch {
+    font-size: clamp(34px, 9vw, 46px);
+  }
+
+  body.dark-bento-theme .hero-subtitle {
+    font-size: 17px;
+  }
+
+  body.dark-bento-theme .tech-marquee {
+    margin-top: 28px;
+  }
+
+  body.dark-bento-theme .story-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  body.dark-bento-theme .story-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  body.dark-bento-theme .story-tab {
+    padding: 8px 6px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  body.dark-bento-theme .story-panels {
+    min-height: auto;
+  }
+
+  body.dark-bento-theme .about-floating-badge {
+    right: 12px;
+    bottom: -10px;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  body.dark-bento-theme .bento-stat-card {
+    padding: 18px 12px;
+  }
+
+  body.dark-bento-theme .bento-stat-card .stat-value {
+    font-size: 22px;
+  }
+
+  body.dark-bento-theme .bento-stat-card .stat-label {
+    font-size: 12px;
+  }
+
+  body.dark-bento-theme .project-card-top {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  body.dark-bento-theme .project-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  body.dark-bento-theme .resume-meta-pills span,
+  body.dark-bento-theme .contact .info-item div {
+    min-width: 0;
+    max-width: 100%;
+    word-break: break-word;
+  }
+
+  body.dark-bento-theme .contact .info-wrap,
+  body.dark-bento-theme .contact .php-email-form {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  body.dark-bento-theme .hdc-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  body.dark-bento-theme .hdc-metrics {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  body.dark-bento-theme .hdc-metric {
+    padding: 10px 6px;
+  }
+
+  body.dark-bento-theme .hdc-metric strong {
+    font-size: 16px;
+  }
+
+  body.dark-bento-theme .hdc-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  body.dark-bento-theme .topbar-brand {
+    font-size: 18px;
+  }
+
+  body.dark-bento-theme .topbar-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  body.dark-bento-theme #resume .section-title .btn-3d-primary {
+    width: 100%;
+    justify-content: center;
+  }
+}
