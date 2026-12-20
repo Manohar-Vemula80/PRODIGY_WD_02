@@ -50,25 +50,39 @@
   });
 
   function php_email_form_submit(thisForm, action, formData) {
-    fetch(action, {
-      method: 'POST',
-      body: formData,
-      headers: {'X-Requested-With': 'XMLHttpRequest'}
-    })
+    const isJsonEndpoint = action.includes('formsubmit.co/ajax/');
+    const fetchOptions = isJsonEndpoint
+      ? {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        }
+      : {
+          method: 'POST',
+          body: formData,
+          headers: {'X-Requested-With': 'XMLHttpRequest'}
+        };
+
+    fetch(action, fetchOptions)
     .then(response => {
       if( response.ok ) {
-        return response.text();
+        return isJsonEndpoint ? response.json() : response.text();
       } else {
         throw new Error(`${response.status} ${response.statusText} ${response.url}`); 
       }
     })
     .then(data => {
       thisForm.querySelector('.loading').classList.remove('d-block');
-      if (data.trim() == 'OK') {
+      const isSuccess = isJsonEndpoint
+        ? (data && (data.success === true || data.success === 'true'))
+        : (typeof data === 'string' && data.trim() == 'OK');
+
+      if (isSuccess) {
         thisForm.querySelector('.sent-message').classList.add('d-block');
         thisForm.reset(); 
       } else {
-        throw new Error(data ? data : 'Form submission failed and no error message returned from: ' + action); 
+        const errMsg = (data && data.message) ? data.message : (typeof data === 'string' ? data : '');
+        throw new Error(errMsg ? errMsg : 'Form submission failed and no error message returned from: ' + action); 
       }
     })
     .catch((error) => {
