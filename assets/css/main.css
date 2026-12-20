@@ -3230,3 +3230,544 @@ body.dark-bento-theme .bento-footer {
   font-size: 13px;
   color: #94a3b8;
 }
+
+
+/*--------------------------------------------------------------
+# Modern SaaS / Agency Client-Ready UI Polish
+--------------------------------------------------------------*/
+html,
+body.dark-bento-theme {
+  overflow-x: hidden;
+  background-color: #09090b;
+  color: #d4d4d8;
+  font-family: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.dark-bento-theme {
+  --background-color: #09090b;
+  --surface-color: #111115;
+  --default-color: #d4d4d8;
+  --heading-color: #fafafa;
+  --accent-color: #6366f1;
+  --accent-gradient: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  --default-font: "Inter", "Plus Jakarta Sans", system-ui, sans-serif;
+  --heading-font: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+body.dark-bento-theme h1,
+body.dark-bento-theme h2,
+body.dark-bento-theme h3,
+body.dark-bento-theme h4 {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  letter-spacing: -0.025em;
+  color: #fafafa;
+}
+
+/* Scroll Progress & Cursor Accent Unification */
+body.dark-bento-theme #scroll-progress {
+  background: linear-gradient(90deg, #6366f1, #818cf8);
+  height: 3px;
+}
+
+body.dark-bento-theme #cursor-dot {
+  background: #818cf8;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.8);
+}
+
+body.dark-bento-theme #cursor-ring {
+  border-color: rgba(129, 140, 248, 0.7);
+  box-shadow: 0 0 14px rgba(99, 102, 241, 0.18);
+}
+
+body.dark-bento-theme #cursor-ring.is-hover {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.12);
+  box-shadow: 0 0 22px rgba(99, 102, 241, 0.35);
+}
+
+body.dark-bento-theme #cursor-glow {
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.1) 0%, rgba(79, 70, 229, 0.04) 45%, transparent 70%);
+}
+
+/* Floating Topbar — Crisp SaaS Navigation */
+body.dark-bento-theme .bento-topbar {
+  top: 18px;
+}
+
+body.dark-bento-theme .topbar-glass {
+  background: rgba(17, 17, 21, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  padding: 10px 18px;
+}
+
+body.dark-bento-theme .topbar-brand .brand-dot {
+  background: #6366f1;
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.75);
+}
+
+body.dark-bento-theme .topbar-brand .brand-accent {
+  color: #6366f1;
+}
+
+body.dark-bento-theme .bento-nav a {
+  color: #a1a1aa;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 14px;
+}
+
+body.dark-bento-theme .bento-nav a:hover,
+body.dark-bento-theme .bento-nav a.active {
+  color: #fafafa;
+  background: rgba(99, 102, 241, 0.16);
+}
+
+body.dark-bento-theme .topbar-icon {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.09);
+  color: #d4d4d8;
+}
+
+body.dark-bento-theme .topbar-icon:hover {
+  color: #fafafa;
+  border-color: rgba(99, 102, 241, 0.6);
+  background: rgba(99, 102, 241, 0.15);
+}
+
+body.dark-bento-theme .topbar-cta {
+  background: #6366f1;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.38);
+}
+
+body.dark-bento-theme .topbar-cta:hover {
+  background: #4f46e5;
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.5);
+}
+
+/* Hero — Clean High-Contrast SaaS Agency Canvas */
+body.dark-bento-theme .hero {
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99, 102, 241, 0.16) 0%, #09090b 65%);
+  padding-top: 136px;
+  padding-bottom: 100px;
+}
+
+body.dark-bento-theme .hero:before {
+  background: linear-gradient(180deg, rgba(9, 9, 11, 0.25) 0%, rgba(9, 9, 11, 0.85) 100%);
+}
+
+body.dark-bento-theme .hero-grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+body.dark-bento-theme .hero-aurora {
+  opacity: 0.45;
+  background:
+    radial-gradient(circle at 25% 30%, rgba(99, 102, 241, 0.22), transparent 48%),
+    radial-gradient(circle at 75% 65%, rgba(79, 70, 229, 0.18), transparent 48%);
+}
+
+body.dark-bento-theme .hero-orb-1 {
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.2), transparent 70%);
+}
+
+body.dark-bento-theme .hero-orb-2 {
+  background: radial-gradient(circle, rgba(129, 140, 248, 0.16), transparent 70%);
+}
+
+body.dark-bento-theme .hero-badge {
+  background: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  color: #e0e7ff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 16px;
+}
+
+body.dark-bento-theme .pulse-dot {
+  background: #6366f1;
+  box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.7);
+}
+
+body.dark-bento-theme .hero-name-glitch {
+  background: linear-gradient(180deg, #ffffff 30%, #c7d2fe 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: none;
+  font-size: clamp(40px, 6vw, 68px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+body.dark-bento-theme .hero-subtitle {
+  color: #a1a1aa;
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 400;
+}
+
+body.dark-bento-theme .hero-subtitle .typed {
+  color: #fafafa;
+  font-weight: 600;
+}
+
+/* Primary & Ghost CTA Buttons — High Conversion Contrast */
+body.dark-bento-theme .btn-3d-primary,
+body.dark-bento-theme .project-btn {
+  background: #6366f1;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 13px 24px;
+  font-weight: 600;
+  box-shadow: 0 4px 18px rgba(99, 102, 241, 0.35);
+}
+
+body.dark-bento-theme .btn-3d-primary:hover,
+body.dark-bento-theme .project-btn:hover {
+  background: #4f46e5;
+  color: #ffffff;
+  box-shadow: 0 10px 28px rgba(99, 102, 241, 0.48);
+}
+
+body.dark-bento-theme .btn-3d-ghost {
+  background: rgba(255, 255, 255, 0.04);
+  color: #fafafa;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 13px 24px;
+  font-weight: 500;
+}
+
+body.dark-bento-theme .btn-3d-ghost:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+}
+
+body.dark-bento-theme .tech-marquee .tech-chip {
+  background: #111115;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e4e4e7;
+}
+
+body.dark-bento-theme .tech-marquee .tech-chip i {
+  color: #818cf8;
+}
+
+/* Generous Section Whitespace & Clean Titles */
+body.dark-bento-theme .bento-section {
+  background: #09090b;
+  padding: 104px 0;
+}
+
+body.dark-bento-theme .bento-section-alt {
+  background: #0c0c10;
+  padding: 104px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+body.dark-bento-theme .section-eyebrow {
+  color: #818cf8;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+body.dark-bento-theme .section-title {
+  padding-bottom: 48px;
+}
+
+body.dark-bento-theme .section-title h2 {
+  color: #fafafa;
+  font-size: clamp(28px, 3.4vw, 38px);
+  font-weight: 700;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+}
+
+body.dark-bento-theme .section-title h2::after {
+  background: #6366f1;
+  width: 48px;
+  height: 3px;
+}
+
+body.dark-bento-theme .section-title p {
+  color: #a1a1aa;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Unified Minimal Card Surfaces */
+body.dark-bento-theme .bento-card,
+body.dark-bento-theme .bento-stat-card,
+body.dark-bento-theme .skill-card-3d,
+body.dark-bento-theme .resume-bento-card,
+body.dark-bento-theme .project-card-3d,
+body.dark-bento-theme .contact .info-wrap,
+body.dark-bento-theme .contact .php-email-form {
+  background: #111115;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 16px 36px -12px rgba(0, 0, 0, 0.5);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+body.dark-bento-theme .bento-card:hover,
+body.dark-bento-theme .bento-stat-card:hover,
+body.dark-bento-theme .skill-card-3d:hover,
+body.dark-bento-theme .resume-bento-card:hover,
+body.dark-bento-theme .project-card-3d:hover {
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 20px 44px -12px rgba(99, 102, 241, 0.16), 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+body.dark-bento-theme .resume-bento-card::before {
+  background: linear-gradient(90deg, #6366f1, #818cf8);
+  height: 2px;
+  opacity: 0.85;
+}
+
+/* Single Portrait Card — Clean Neutral Frame */
+body.dark-bento-theme .about-img-3d-wrap {
+  background: linear-gradient(145deg, rgba(99, 102, 241, 0.55), rgba(255, 255, 255, 0.1));
+  padding: 3px;
+  border-radius: 18px;
+  animation: float-3d 6s ease-in-out infinite;
+}
+
+body.dark-bento-theme .about-img-3d {
+  border-radius: 15px;
+}
+
+body.dark-bento-theme .about-floating-badge {
+  background: #111115;
+  border: 1px solid rgba(99, 102, 241, 0.45);
+  color: #fafafa;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+body.dark-bento-theme .portrait-meta p {
+  color: #a1a1aa;
+}
+
+body.dark-bento-theme .portrait-socials a {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.09);
+  color: #d4d4d8;
+}
+
+body.dark-bento-theme .portrait-socials a:hover {
+  color: #ffffff;
+  background: rgba(99, 102, 241, 0.2);
+  border-color: #6366f1;
+}
+
+/* Story Tabs & Info Cards */
+body.dark-bento-theme .story-tag {
+  background: rgba(99, 102, 241, 0.12);
+  border-color: rgba(99, 102, 241, 0.28);
+  color: #c7d2fe;
+}
+
+body.dark-bento-theme .story-tab.active {
+  background: #6366f1;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35);
+}
+
+body.dark-bento-theme .text-gradient {
+  background: linear-gradient(120deg, #818cf8, #c7d2fe);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body.dark-bento-theme .story-body {
+  color: #a1a1aa;
+}
+
+body.dark-bento-theme .about-info-card {
+  background: #16161b;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+}
+
+body.dark-bento-theme .about-info-card:hover {
+  border-color: rgba(99, 102, 241, 0.45);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-bento-theme .about-info-card i {
+  background: rgba(99, 102, 241, 0.14);
+  color: #818cf8;
+}
+
+body.dark-bento-theme .about-info-card strong {
+  color: #a1a1aa;
+}
+
+body.dark-bento-theme .about-info-card span {
+  color: #fafafa;
+}
+
+/* Stat Cards */
+body.dark-bento-theme .bento-stat-card .stat-icon {
+  background: rgba(99, 102, 241, 0.14);
+  color: #818cf8;
+}
+
+body.dark-bento-theme .bento-stat-card .stat-label {
+  color: #a1a1aa;
+}
+
+/* Skills Progress Bars — Clean SaaS Indigo */
+body.dark-bento-theme .skills .progress-bar-wrap {
+  background: rgba(255, 255, 255, 0.07);
+  height: 10px;
+}
+
+body.dark-bento-theme .skills .progress-bar {
+  background: linear-gradient(90deg, #4f46e5, #818cf8);
+  height: 10px;
+}
+
+body.dark-bento-theme .skills .progress-bar::before {
+  width: 12px;
+  height: 12px;
+  border-color: #6366f1;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.8);
+}
+
+body.dark-bento-theme .skills .progress .skill .val,
+body.dark-bento-theme .skill-icon {
+  color: #818cf8;
+}
+
+/* Resume & Project Icons / Badges */
+body.dark-bento-theme .resume-bento-icon,
+body.dark-bento-theme .project-icon {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+}
+
+body.dark-bento-theme .resume-bento-label,
+body.dark-bento-theme .resume-institute {
+  color: #818cf8 !important;
+}
+
+body.dark-bento-theme .resume .resume-item h5,
+body.dark-bento-theme .project-tag {
+  background: rgba(99, 102, 241, 0.14);
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  color: #c7d2fe;
+}
+
+body.dark-bento-theme .project-tech-stack span {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #d4d4d8;
+}
+
+body.dark-bento-theme .project-card-glow {
+  background: radial-gradient(420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(99, 102, 241, 0.14), transparent 48%);
+}
+
+body.dark-bento-theme .resume-cert-item {
+  background: #16161b;
+  border-color: rgba(255, 255, 255, 0.07);
+}
+
+body.dark-bento-theme .resume-cert-item:hover {
+  border-color: rgba(99, 102, 241, 0.45);
+  background: rgba(99, 102, 241, 0.08);
+}
+
+body.dark-bento-theme .resume-cert-item i {
+  background: rgba(99, 102, 241, 0.14);
+  color: #818cf8;
+}
+
+/* Contact & Footer */
+body.dark-bento-theme .contact .info-item i {
+  background: rgba(99, 102, 241, 0.14);
+  color: #818cf8;
+}
+
+body.dark-bento-theme .contact .info-item:hover {
+  background: rgba(99, 102, 241, 0.07);
+}
+
+body.dark-bento-theme .contact .php-email-form .form-control {
+  background: #09090b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fafafa;
+  padding: 12px 14px;
+}
+
+body.dark-bento-theme .contact .php-email-form .form-control:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+body.dark-bento-theme .contact .php-email-form button[type="submit"] {
+  background: #6366f1;
+  color: #ffffff;
+  box-shadow: 0 4px 18px rgba(99, 102, 241, 0.35);
+}
+
+body.dark-bento-theme .contact .php-email-form button[type="submit"]:hover {
+  background: #4f46e5;
+  box-shadow: 0 10px 26px rgba(99, 102, 241, 0.48);
+}
+
+body.dark-bento-theme .scroll-top {
+  background: #6366f1;
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+}
+
+body.dark-bento-theme .scroll-top:hover {
+  background: #4f46e5;
+}
+
+body.dark-bento-theme .bento-footer {
+  background: #09090b;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  color: #a1a1aa;
+  padding: 36px 0;
+}
+
+/* Mobile & Tablet Responsiveness Polish */
+@media (max-width: 767px) {
+  body.dark-bento-theme .hero {
+    padding-top: 112px;
+    padding-bottom: 72px;
+  }
+  body.dark-bento-theme .bento-section,
+  body.dark-bento-theme .bento-section-alt {
+    padding: 72px 0;
+  }
+  body.dark-bento-theme .bento-card,
+  body.dark-bento-theme .resume-bento-inner,
+  body.dark-bento-theme .project-card-inner {
+    padding: 22px;
+  }
+  body.dark-bento-theme .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  body.dark-bento-theme .hero-actions a {
+    justify-content: center;
+  }
+}
